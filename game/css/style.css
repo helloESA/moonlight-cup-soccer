@@ -1,0 +1,28 @@
+/* Moonlight Cup Soccer — page styling: a dark stadium night around the pitch. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0b1020; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", Verdana, Geneva, sans-serif;
+  color: #dfe8ff;
+}
+#stage { text-align: center; padding: 10px 0 14px; }
+#gameCanvas {
+  display: block;
+  margin: 0 auto;
+  background: #14532d;
+  border: 4px solid #1f2a4d;
+  border-radius: 10px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  max-width: 98vw;
+  height: auto;
+}
+#controlsLine {
+  margin: 10px auto 0;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  color: #9fb4e8;
+}
